@@ -1,0 +1,28 @@
+.button1{
+    margin-top: 20%;
+    width: 60px;
+    height: 30px;
+}
+.button2{
+    width: 60px;
+    height: 30px;
+    margin-left:40%;
+}
+.img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.5s ease; 
+}
+.box{
+    position: relative;
+    width: 50%;
+    height: 300px;
+    overflow: hidden;
+}
+.box .img:first-child {
+    opacity: 1;
+}
